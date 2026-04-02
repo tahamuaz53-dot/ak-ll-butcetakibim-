@@ -1,16 +1,28 @@
-# akll_bte_tabikim
+# 💰 Akıllı Bütçe Takibim
 
-A new Flutter project.
+![C#](https://img.shields.io/badge/C%23-Language-blueviolet)
+![.NET](https://img.shields.io/badge/.NET-Framework-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-## Getting Started
+Kişisel gelir ve giderlerinizi kolayca yönetmek, bütçe planlaması yapmak ve harcamalarınızı kategorize etmek için geliştirilmiş bir masaüstü uygulamasıdır.
 
-This project is a starting point for a Flutter application.
+## 🚀 Özellikler
 
-A few resources to get you started if this is your first Flutter project:
+* **Gelir/Gider Takibi:** Günlük harcamalarınızı ve kazançlarınızı anlık olarak kaydedin.
+* **Kategorizasyon:** Harcamalarınızı Market, Fatura, Eğlence gibi kategorilere ayırın.
+* **Görsel Raporlama:** Bütçe durumunuzu grafiklerle analiz edin.
+* **Veritabanı Desteği:** Verileriniz güvenli bir şekilde saklanır ve yönetilir.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Kullanılan Teknolojiler
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* **Dil:** C#
+* **Platform:** .NET / Windows Forms (veya WPF hangisini kullanıyorsan değiştirebilirsin)
+* **Veritabanı:** SQL Server / SQLite
+
+## 💻 Kurulum
+
+Projeyi yerel bilgisayarınızda çalıştırmak için şu adımları izleyin:
+
+1. Bu depoyu klonlayın:
+   ```bash
+   git clone [https://github.com/tahamuaz53-dot/ak-ll-butcetakibim-.git](https://github.com/tahamuaz53-dot/ak-ll-butcetakibim-.git)
